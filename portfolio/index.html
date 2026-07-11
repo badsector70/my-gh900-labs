@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>My GitHub Portfolio</title>
+    <meta
+      name="description"
+      content="A starter portfolio published with GitHub Pages for the GH-900 GitHub Foundations course."
+    />
+    <style>
+      :root {
+        color-scheme: light dark;
+        --ink: #1a1a2e;
+        --bg: #ffffff;
+        --accent: #2563eb;
+      }
+      * { box-sizing: border-box; }
+      html, body { margin: 0; max-width: 100vw; overflow-x: hidden; }
+      body {
+        font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+        line-height: 1.6;
+        color: var(--ink);
+        background: var(--bg);
+      }
+      a.skip-link {
+        position: absolute;
+        left: -999px;
+        background: var(--accent);
+        color: #fff;
+        padding: 0.5rem 1rem;
+        border-radius: 0 0 0.5rem 0;
+      }
+      a.skip-link:focus { left: 0; }
+      header, main, footer {
+        max-width: 48rem;
+        margin: 0 auto;
+        padding: clamp(1rem, 4vw, 2rem);
+      }
+      header { border-bottom: 1px solid #e5e7eb; }
+      h1 { font-size: clamp(1.75rem, 6vw, 2.75rem); margin: 0 0 0.25rem; }
+      .tagline { color: #475569; margin: 0; }
+      section { margin-block: 2rem; }
+      a { color: var(--accent); }
+      a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+      ul { padding-left: 1.25rem; }
+      footer { color: #64748b; font-size: 0.9rem; border-top: 1px solid #e5e7eb; }
+    </style>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header>
+      <h1>Your Name</h1>
+      <p class="tagline">Learning GitHub the hands-on way. Edit this page in Task 06.</p>
+    </header>
+
+    <main id="main-content">
+      <section aria-labelledby="about-heading">
+        <h2 id="about-heading">About</h2>
+        <p>
+          Replace this paragraph with a short introduction. This page is published
+          with GitHub Pages straight from your repository.
+        </p>
+      </section>
+
+      <section aria-labelledby="projects-heading">
+        <h2 id="projects-heading">Projects</h2>
+        <ul>
+          <li><a href="https://github.com/">A project you are proud of</a></li>
+          <li><a href="https://github.com/">Another project</a></li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="contact-heading">
+        <h2 id="contact-heading">Find me</h2>
+        <ul>
+          <li><a href="https://github.com/">GitHub profile</a></li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      <p>Built for the GH-900 GitHub Foundations course by Certy.</p>
+    </footer>
+  </body>
+</html>

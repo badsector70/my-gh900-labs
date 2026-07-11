@@ -1,0 +1,24 @@
+name: Hello GH-900
+
+# This is a minimal GitHub Actions workflow. You explore it in Task 07.
+# It runs automatically on every push and pull request to the main branch.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch: {}
+
+jobs:
+  greet:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+
+      - name: Say hello
+        run: echo "Hello from GitHub Actions. Your workflow ran successfully."
+
+      # Task 07: add a second step below, for example printing the date,
+      # then commit and watch the new run in the Actions tab.
