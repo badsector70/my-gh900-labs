@@ -11,3 +11,4 @@
 ## My GH-900 goal
 
 Learn as much as I can
+Added a bit more about me!
