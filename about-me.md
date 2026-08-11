@@ -10,6 +10,6 @@
 
 ## My GH-900 goal
 
-Learn as much as I can
+_Learn as much as I can_
 Added a bit more about me!
 
